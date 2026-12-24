@@ -1,6 +1,6 @@
 package com.boaglio.minhasmoedas.teste.core;
 
-import org.junit.BeforeClass;
+import org.junit.jupiter.api.BeforeAll;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.ie.InternetExplorerDriver;
@@ -13,7 +13,7 @@ public class SeleniumTest {
 
 	private static boolean isInternetExplorer;
 
-	@BeforeClass
+	@BeforeAll
 	public static void setUpBeforeClass() throws Exception {
 		String webBrowser = System.getProperty(PARAMETRO_WEB_BROWSER);
 
