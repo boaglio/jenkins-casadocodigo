@@ -1,7 +1,7 @@
 package com.boaglio.minhasmoedas.teste.it;
 
-import org.junit.Assert;
-import org.junit.Test;
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
@@ -21,7 +21,7 @@ public class CambioHomeIT  extends AbstractSelenium  {
 
 		driver.get(url);
 
-		Assert.assertTrue(driver.getPageSource().contains(
+		Assertions.assertTrue(driver.getPageSource().contains(
 				Site.homeTitle.value()));
 
 		try {
@@ -30,8 +30,8 @@ public class CambioHomeIT  extends AbstractSelenium  {
 			e.printStackTrace();
 		}
 
-		Assert.assertTrue(driver.getPageSource().contains(Site.cambioValidation1.value()));
-		Assert.assertTrue(driver.getPageSource().contains(Site.cambioValidation2.value()));
+		Assertions.assertTrue(driver.getPageSource().contains(Site.cambioValidation1.value()));
+		Assertions.assertTrue(driver.getPageSource().contains(Site.cambioValidation2.value()));
 
 		SeleniumUtils.tiraScreenshot(this.getClass().getSimpleName(), driver);
 

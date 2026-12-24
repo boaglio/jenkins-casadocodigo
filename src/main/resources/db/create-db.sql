@@ -4,7 +4,7 @@ DROP DATABASE IF EXISTS minhasmoedas_dev;
 DROP DATABASE IF EXISTS minhasmoedas_aceite;
 DROP DATABASE IF EXISTS minhasmoedas_prod;
 
-create user boaglio;
+create user 'boaglio'@'%' IDENTIFIED BY 'boaglio';
 
 create database minhasmoedas_dev DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
@@ -14,7 +14,7 @@ create database minhasmoedas_prod DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicod
 
 use minhasmoedas_dev;
 
-GRANT ALL PRIVILEGES ON *.* TO 'boaglio'@'%' IDENTIFIED BY 'boaglio';
+GRANT ALL PRIVILEGES ON *.* TO 'boaglio'@'%';
 
 DROP TABLE IF EXISTS dolar_day;
 
@@ -42,7 +42,7 @@ INSERT INTO dolar_mes VALUES (1,'1995-01-01','0.8461');
 
 use minhasmoedas_aceite;
 
-GRANT ALL PRIVILEGES ON *.* TO 'boaglio'@'%' IDENTIFIED BY 'boaglio';
+GRANT ALL PRIVILEGES ON *.* TO 'boaglio'@'%';
 
 CREATE TABLE dolar_day (
   id_dolar_day int(11) NOT NULL AUTO_INCREMENT,
@@ -68,7 +68,7 @@ INSERT INTO dolar_mes VALUES (1,'1995-01-01','0.8461');
 
 use minhasmoedas_prod;
 
-GRANT ALL PRIVILEGES ON *.* TO 'boaglio'@'%' IDENTIFIED BY 'boaglio';
+GRANT ALL PRIVILEGES ON *.* TO 'boaglio'@'%';
 
 CREATE TABLE dolar_day (
   id_dolar_day int(11) NOT NULL AUTO_INCREMENT,
